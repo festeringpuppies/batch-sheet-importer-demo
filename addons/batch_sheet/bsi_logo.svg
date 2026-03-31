@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="16"
+   height="16"
+   viewBox="0 0 4.2333332 4.2333333"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   sodipodi:docname="bsi_logo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#333333"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="33.833333"
+     inkscape:cx="11.985222"
+     inkscape:cy="12"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="display:inline;fill:#e0e0e0;fill-opacity:1;stroke:none;stroke-width:0.640855;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 1.5292308,1.5913951 0.50400826,1.3622687 0,3.0945334 0.77902024,2.6185415 0.98451184,3.1493885 1.5034082,2.5756461 2.1499695,3.9997699 2.6169303,2.5327509 3.083891,3.2508196 3.3892119,2.5070137 4.2333333,2.9788618 3.8662016,1.3559664 2.7308993,1.550185 2.5091701,0.29361672 2.3535165,0.93734187 c -0.3692913,0.0611828 -0.3277577,0.00572 -0.5033669,0.00858 L 1.6051818,0.23356345 Z"
+       id="path240"
+       sodipodi:nodetypes="cccccccccccccccccc" />
+    <path
+       fill="#e0e0e0"
+       d="m 0.86967509,0.3437041 -0.5291666,0.52916664 a 0.26458333,0.26458333 0 0 0 0.3741208,0.37412076 l 0.077523,-0.077523 V 3.441181 H 3.0638648 L 2.9863418,3.518704 A 0.26458333,0.26458333 0 0 0 3.3604626,3.8928248 L 3.8896293,3.3636582 a 0.26458333,0.26458333 0 0 0 0,-0.3741208 L 3.3604626,2.4603707 A 0.26458333,0.26458333 0 0 0 2.9863418,2.8344915 l 0.077523,0.077523 H 1.6954397 L 3.1734022,1.434052 v 0.1100666 a 0.26458335,0.26458335 0 0 0 0.5291667,0 V 0.79534784 A 0.26458333,0.26458333 0 0 0 3.4379855,0.53076451 H 2.6892147 a 0.26458333,0.26458333 0 0 0 0,0.52916659 H 2.7992814 L 1.3213189,2.5378936 v -1.368425 l 0.077523,0.077523 A 0.26458333,0.26458333 0 0 0 1.7729626,0.87287074 L 1.243796,0.3437041 a 0.26458333,0.26458333 0 0 0 -0.37412091,0 z"
+       id="path3566"
+       style="display:none;stroke-width:0.264583" />
+  </g>
+</svg>

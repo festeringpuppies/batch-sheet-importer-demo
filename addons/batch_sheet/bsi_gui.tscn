@@ -1,0 +1,403 @@
+[gd_scene format=3 uid="uid://cfmndkje2kyl4"]
+
+[ext_resource type="Script" uid="uid://5d0mtgiohqri" path="res://addons/batch_sheet/bsi_gui.gd" id="1_l8ei4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n7c50"]
+bg_color = Color(0.0807833, 0.0807834, 0.0807833, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0.8, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ffimk"]
+bg_color = Color(0.267062, 0.678921, 0.617902, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[node name="GUI" type="Control" unique_id=480435370]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_l8ei4")
+
+[node name="MainThing" type="MarginContainer" parent="." unique_id=711513230]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 237.0
+offset_top = 48.0
+offset_right = 883.0
+offset_bottom = 562.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Everything" type="HBoxContainer" parent="MainThing" unique_id=612332284]
+layout_mode = 2
+
+[node name="VBoxItemList" type="VBoxContainer" parent="MainThing/Everything" unique_id=1990635908]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+tooltip_text = "Select spritesheets to process"
+
+[node name="listlabel" type="Label" parent="MainThing/Everything/VBoxItemList" unique_id=2014646358]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+text = "ANIMATION LIST"
+horizontal_alignment = 1
+
+[node name="ItemList" type="ItemList" parent="MainThing/Everything/VBoxItemList" unique_id=302148753]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+select_mode = 1
+allow_reselect = true
+auto_height = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainThing/Everything/VBoxItemList" unique_id=1967354119]
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="btn_deselect" type="Button" parent="MainThing/Everything/VBoxItemList/HBoxContainer" unique_id=31755495]
+custom_minimum_size = Vector2(125, 0)
+layout_mode = 2
+text = "DESELECT ALL"
+
+[node name="btn_select" type="Button" parent="MainThing/Everything/VBoxItemList/HBoxContainer" unique_id=116579457]
+custom_minimum_size = Vector2(125, 0)
+layout_mode = 2
+text = "SELECT ALL"
+
+[node name="Control2" type="Control" parent="MainThing/Everything" unique_id=2036011787]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="VBoxMiddle" type="VBoxContainer" parent="MainThing/Everything" unique_id=772580631]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MainThing/Everything/VBoxMiddle" unique_id=1409414344]
+layout_mode = 2
+text = "SPRITE SIZE"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainThing/Everything/VBoxMiddle" unique_id=1637727548]
+layout_mode = 2
+alignment = 1
+
+[node name="edit_width" type="LineEdit" parent="MainThing/Everything/VBoxMiddle/HBoxContainer" unique_id=1049558233]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+placeholder_text = "640"
+editable = false
+
+[node name="Label" type="Label" parent="MainThing/Everything/VBoxMiddle/HBoxContainer" unique_id=1846462068]
+layout_mode = 2
+text = "x"
+
+[node name="edit_height" type="LineEdit" parent="MainThing/Everything/VBoxMiddle/HBoxContainer" unique_id=750692144]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+placeholder_text = "640"
+editable = false
+
+[node name="Control4" type="Control" parent="MainThing/Everything/VBoxMiddle" unique_id=357282649]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Control6" type="Control" parent="MainThing/Everything/VBoxMiddle" unique_id=1537483958]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="CheckButton" type="CheckButton" parent="MainThing/Everything/VBoxMiddle/Control6" unique_id=2054636042]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 140.0
+offset_top = -24.0
+offset_right = -48.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 1.5708
+scale = Vector2(1.77, 1.77)
+size_flags_horizontal = 4
+tooltip_text = "Toggle between how to specify the spritesheet(s) layout(s)"
+button_pressed = true
+
+[node name="Control5" type="Control" parent="MainThing/Everything/VBoxMiddle" unique_id=1311945059]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MainThing/Everything/VBoxMiddle" unique_id=1789301464]
+layout_mode = 2
+text = "NUMBER OF COLUMNS"
+horizontal_alignment = 1
+
+[node name="edit_columns" type="LineEdit" parent="MainThing/Everything/VBoxMiddle" unique_id=1122347332]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "1"
+alignment = 1
+
+[node name="Control7" type="Control" parent="MainThing/Everything/VBoxMiddle" unique_id=1077220676]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MainThing/Everything/VBoxMiddle" unique_id=1105768915]
+layout_mode = 2
+text = "# OF FRAMES PER ANIMATION"
+horizontal_alignment = 1
+
+[node name="edit_framesper" type="SpinBox" parent="MainThing/Everything/VBoxMiddle" unique_id=2027079450]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+
+[node name="Control8" type="Control" parent="MainThing/Everything/VBoxMiddle" unique_id=118424214]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="MainThing/Everything/VBoxMiddle" unique_id=271268994]
+layout_mode = 2
+text = "FRAMES PER SECOND"
+horizontal_alignment = 1
+
+[node name="edit_fps" type="SpinBox" parent="MainThing/Everything/VBoxMiddle" unique_id=345431875]
+unique_name_in_owner = true
+layout_mode = 2
+min_value = 1.0
+max_value = 99999.0
+value = 5.0
+alignment = 1
+
+[node name="Control9" type="Control" parent="MainThing/Everything/VBoxMiddle" unique_id=1517416005]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="check_loop" type="CheckButton" parent="MainThing/Everything/VBoxMiddle" unique_id=1367096758]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Set all the selected animations to loop"
+theme_override_constants/h_separation = 15
+button_pressed = true
+text = "loop"
+
+[node name="Control10" type="Control" parent="MainThing/Everything/VBoxMiddle" unique_id=902011866]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Label5" type="Label" parent="MainThing/Everything/VBoxMiddle" unique_id=1517432172]
+layout_mode = 2
+text = "starting animation #"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="start_anim_num" type="SpinBox" parent="MainThing/Everything/VBoxMiddle" unique_id=1484589508]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+tooltip_text = "For 8-way animations, the # of the animation that appears first in the first spreadsheet for that animation group"
+max_value = 7.0
+alignment = 1
+
+[node name="Control3" type="Control" parent="MainThing/Everything" unique_id=1276023191]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="MainThing/Everything" unique_id=1101560045]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="VBoxOutput" type="VBoxContainer" parent="MainThing/Everything" unique_id=400465839]
+layout_mode = 2
+
+[node name="VBoxRegular" type="VBoxContainer" parent="MainThing/Everything/VBoxOutput" unique_id=2007257892]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=737909242]
+layout_mode = 2
+text = "START HERE"
+horizontal_alignment = 1
+
+[node name="load_button" type="Button" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=337363940]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Select the folder that contains the spritesheets"
+text = "SELECT SHEET FOLDER"
+
+[node name="Control4" type="Control" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=1347529993]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=1381958742]
+layout_mode = 2
+text = "OUTPUT FILE NAME"
+horizontal_alignment = 1
+
+[node name="FileNameEdit" type="LineEdit" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=1175760486]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+placeholder_text = "output.tres"
+
+[node name="output_button" type="Button" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=1821740094]
+layout_mode = 2
+text = "SELECT OUTPUT FILE"
+
+[node name="Control2" type="Control" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=865786751]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="check_reset_file" type="CheckBox" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=1506430697]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Start the .tres file from scratch; uncheck to add new animations to an existing file"
+text = "delete old tres file"
+
+[node name="Control5" type="Control" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=1761155307]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="process_button" type="Button" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=400092756]
+layout_mode = 2
+text = "PROCESS"
+
+[node name="Control6" type="Control" parent="MainThing/Everything/VBoxOutput/VBoxRegular" unique_id=601920904]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="MainThing/Everything/VBoxOutput" unique_id=806145296]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_n7c50")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainThing/Everything/VBoxOutput/Panel" unique_id=1591700787]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -90.0
+offset_top = -12.0
+offset_right = 90.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Label2" type="Label" parent="MainThing/Everything/VBoxOutput/Panel/HBoxContainer" unique_id=2072998731]
+layout_mode = 2
+text = "GUI"
+
+[node name="check_select" type="CheckButton" parent="MainThing/Everything/VBoxOutput/Panel/HBoxContainer" unique_id=1450992177]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+button_pressed = true
+
+[node name="Label" type="Label" parent="MainThing/Everything/VBoxOutput/Panel/HBoxContainer" unique_id=2029305956]
+layout_mode = 2
+text = "batch"
+
+[node name="Control7" type="Control" parent="MainThing/Everything/VBoxOutput" unique_id=425086938]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="BatchPanel" type="Panel" parent="MainThing/Everything/VBoxOutput" unique_id=2075890498]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 150)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ffimk")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainThing/Everything/VBoxOutput/BatchPanel" unique_id=2144155394]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="batch_button_res" type="Button" parent="MainThing/Everything/VBoxOutput/BatchPanel/VBoxContainer" unique_id=1459922877]
+layout_mode = 2
+text = "SELECT CSV FILE (res)"
+
+[node name="batch_button" type="Button" parent="MainThing/Everything/VBoxOutput/BatchPanel/VBoxContainer" unique_id=561490141]
+layout_mode = 2
+text = "SELECT CSV FILE"
+
+[node name="BatchNameEdit" type="LineEdit" parent="MainThing/Everything/VBoxOutput/BatchPanel/VBoxContainer" unique_id=1845399494]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "thang.csv"
+
+[node name="Control8" type="Control" parent="MainThing/Everything/VBoxOutput/BatchPanel/VBoxContainer" unique_id=1109622958]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="batch_mode" type="Button" parent="MainThing/Everything/VBoxOutput/BatchPanel/VBoxContainer" unique_id=2102883718]
+layout_mode = 2
+text = "BATCH PROCESS"
+
+[node name="VBoxAnimationListOrig" type="VBoxContainer" parent="." unique_id=1693986929]
+visible = false
+layout_mode = 0
+offset_left = 451.5
+offset_top = 48.0
+offset_right = 751.5
+offset_bottom = 562.0
+
+[node name="listlabel" type="Label" parent="VBoxAnimationListOrig" unique_id=936116014]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+text = "ANIMATION LIST and # of FILES"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxAnimationListOrig" unique_id=1805845527]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="animation_list" type="Label" parent="VBoxAnimationListOrig/ScrollContainer" unique_id=1663635234]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "it
+might
+be
+nice
+to 
+use 
+something 
+else
+"
+
+[connection signal="pressed" from="MainThing/Everything/VBoxItemList/HBoxContainer/btn_deselect" to="." method="_on_btn_deselect_pressed"]
+[connection signal="pressed" from="MainThing/Everything/VBoxItemList/HBoxContainer/btn_select" to="." method="_on_btn_select_pressed"]
+[connection signal="toggled" from="MainThing/Everything/VBoxMiddle/Control6/CheckButton" to="." method="_on_check_button_toggled"]
+[connection signal="pressed" from="MainThing/Everything/VBoxOutput/VBoxRegular/load_button" to="." method="_on_load_button_pressed"]
+[connection signal="pressed" from="MainThing/Everything/VBoxOutput/VBoxRegular/output_button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="MainThing/Everything/VBoxOutput/VBoxRegular/process_button" to="." method="_on_process_button_pressed"]
+[connection signal="toggled" from="MainThing/Everything/VBoxOutput/Panel/HBoxContainer/check_select" to="." method="_on_check_select_toggled"]
+[connection signal="pressed" from="MainThing/Everything/VBoxOutput/BatchPanel/VBoxContainer/batch_button_res" to="." method="_on_batch_button_res_pressed"]
+[connection signal="pressed" from="MainThing/Everything/VBoxOutput/BatchPanel/VBoxContainer/batch_button" to="." method="_on_batch_button_pressed"]
+[connection signal="pressed" from="MainThing/Everything/VBoxOutput/BatchPanel/VBoxContainer/batch_mode" to="." method="_on_batch_mode_pressed"]

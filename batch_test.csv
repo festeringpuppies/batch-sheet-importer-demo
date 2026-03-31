@@ -1,0 +1,6 @@
+#anim, ncol, nframes, fps, start, loop
+res://sheets
+res://output/bsi_output.tres
+idle1,10,10,10,2,true
+walk,10,10,10,2,true
+wave,10,15,12,0,false
